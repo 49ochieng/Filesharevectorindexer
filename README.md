@@ -24,7 +24,7 @@ A professional, reusable solution for indexing file shares into Azure AI Search 
 
 ### 1. Clone and Setup
 ```bash
-git clone https://github.com/yourusername/fileshare-indexer.git
+git clone https://github.com/49ochieng/fileshare-indexer.git
 cd fileshare-indexer
 
 # Create virtual environment
